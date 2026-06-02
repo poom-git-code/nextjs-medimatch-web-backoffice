@@ -1,0 +1,40 @@
+{
+	"tab": {
+		"pending": "Pending ({{count}})",
+		"hired": "Hired ({{count}})"
+	},
+	"hiring_position": {
+		"label": "Hiring Position"
+	},
+	"table": {
+		"empty": "No Applicants",
+		"column": {
+			"name": "Name",
+			"max_experiences": "Max Experiences",
+			"fit_score": "Fit Score",
+			"specialities": "Specialities",
+			"action": "Action"
+		},
+		"reviews": "({{count}} reviews)",
+		"experience": "Exp: {{years}} year(s), {{months}} month(s)",
+		"view_cv": "View full CV"
+	},
+	"filter": {
+		"button": "Filter",
+		"title": "Filters",
+		"specialty": {
+			"label": "Specialty",
+			"placeholder": "Search Specialty"
+		},
+		"user_level": {
+			"label": "User Level",
+			"level_1": "Level 1",
+			"level_2": "Level 2",
+			"level_3": "Level 3"
+		},
+		"fit_score": {
+			"label": "Fit Score"
+		},
+		"apply": "Apply"
+	}
+}

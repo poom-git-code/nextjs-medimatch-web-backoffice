@@ -1,0 +1,20 @@
+export const IconBank = ({ className }: { className?: string }) => {
+	return (
+		<svg
+			className={className}
+			width="22"
+			height="22"
+			viewBox="0 0 22 22"
+			fill="none"
+			xmlns="http://www.w3.org/2000/svg"
+		>
+			<path
+				d="M2.6 13.6V10.9313M7.93333 13.6V10.9313M13.2667 13.6V10.9313M18.6 13.6V10.9313M1 17H20.2V20.2H1V17ZM1 7.4V5.26667L10.2055 1L20.2 5.26667V7.4H1Z"
+				stroke="#6B747E"
+				strokeWidth="2"
+				strokeLinecap="round"
+				strokeLinejoin="round"
+			/>
+		</svg>
+	);
+};

@@ -1,0 +1,74 @@
+{
+	"my_package": "แพ็กเกจของฉัน",
+	"unlimited": "ไม่จำกัด",
+	"view_all": "ดูทั้งหมด",
+	"no_active_package": "คุณไม่มีแพ็กเกจที่ใช้งานอยู่",
+	"my_packace": {
+		"card": {
+			"remaining_ft": "Job Post Remaining",
+			"remaining_pt": "Position Remaining",
+			"used_ft": "Job Post Used",
+			"used_pt": "Position Used",
+			"cv_viewing_quota": "CV Viewing Quota",
+			"hiring_position": "Position Hiring",
+			"job_posts": "Job Posts"
+		}
+	},
+	"tooltip": {
+		"package_duration": "ระยะเวลาแพ็กเกจ : {{Month}} เดือน"
+	},
+	"action_button": {
+		"close": "ปิด"
+	},
+	"model": {
+		"created_on": "สร้างเมื่อ : {{date}}",
+		"credit_allocation": "การจัดสรรเครดิต",
+		"hiring_position": "ตำแหน่งงาน: {{credit}} เครดิต (อนุญาตให้ประกาศงาน 1 รายการ)",
+		"job_postings": "ประกาศงาน: {{credit}} เครดิต (อนุญาตให้ประกาศงาน 1 รายการ)",
+		"cv_views": "ดู CV {{role}}: โควตา {{credit}} ครั้ง"
+	},
+	"credit_usage_history": "ประวัติการใช้เครดิต",
+	"tab": {
+		"active": "ใช้งานอยู่",
+		"expired": "หมดอายุ"
+	},
+	"input": {
+		"search": {
+			"placeholder": "ค้นหาแพ็กเกจ",
+			"label": "ค้นหา"
+		}
+	},
+	"filter": {
+		"filter_title": "ตัวกรอง",
+		"job_type": "ประเภทงาน",
+		"department": "แผนก",
+		"select_department": "เลือกแผนก"
+	},
+	"package_card": {
+		"no_packages_available": "ไม่มีแพ็กเกจ",
+		"full_time": "เต็มเวลา",
+		"part_time": "พาร์ทไทม์"
+	},
+	"table": {
+		"job_id": "รหัสงาน",
+		"package": "แพ็กเกจ",
+		"department": "แผนก",
+		"job_type": "ประเภทงาน",
+		"type": "ประเภท",
+		"credit": "เครดิต",
+		"balance": "คงเหลือ",
+		"job_title": "ชื่องาน",
+		"requested_by": "ผู้ขอ",
+		"created_on": "วันที่สร้าง",
+		"incoming": "เข้า",
+		"outgoing": "ออก"
+	},
+	"button": {
+		"filter": "ตัวกรอง",
+		"export_csv": "ส่งออก CSV"
+	},
+	"message": {
+		"download_success": "ดาวน์โหลดสำเร็จ",
+		"download_failed": "ดาวน์โหลดล้มเหลว"
+	}
+}

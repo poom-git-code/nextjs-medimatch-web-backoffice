@@ -1,0 +1,57 @@
+{
+	"header": {
+		"status": {
+			"pending": "Pending",
+			"hired": "Hired"
+		},
+		"export_cv": "Export Full CV",
+		"exporting_cv": "Exporting CV...",
+		"matching_criteria": "Matching criteria :",
+		"ratings": "{{value}} Ratings",
+		"reviews": "{{count}} Reviews",
+		"level": "Level {{level}}"
+	},
+	"left_panel": {
+		"personal_info": {
+			"title": "Personal info",
+			"gender": "Gender :",
+			"age": "Age :",
+			"age_value": "{{age}} Years Old",
+			"nickname": "Nickname :"
+		},
+		"professional_license": {
+			"title": "Professional License",
+			"verified": "Verified",
+			"unverified": "Unverified"
+		},
+		"contact_info": {
+			"title": "Contact info",
+			"address": "Address :",
+			"email": "Email :",
+			"line_id": "Line ID :",
+			"phone": "Phone :",
+			"locked_message": "Full contact details are available upon successful hiring."
+		}
+	},
+	"tabs": {
+		"experiences": "Experiences",
+		"specialities": "Specialities",
+		"educations": "Educations",
+		"verified": "Verified",
+		"unverified": "Unverified"
+	},
+	"footer": {
+		"hire_button": "Hire Candidate",
+		"hire_disabled": "Only the job creator can hire applicants, or the position is already filled."
+	},
+	"hire_modal": {
+		"title": "Confirmation Hire Candidate",
+		"message": "Are you sure you want to hire {{name}}?",
+		"cancel": "Cancel",
+		"confirm": "Confirm Hire"
+	},
+	"toast": {
+		"hire_success": "Candidate hired successfully",
+		"hire_error": "Failed to hire candidate. Please try again."
+	}
+}

@@ -1,0 +1,25 @@
+import { cn } from "@libs/utils/css";
+import * as RadioGroupPrimitive from "@radix-ui/react-radio-group";
+import React from "react";
+
+const RadioItem = React.forwardRef<
+	React.ElementRef<typeof RadioGroupPrimitive.Item>,
+	React.ComponentPropsWithoutRef<typeof RadioGroupPrimitive.Item>
+>(({ className, ...props }, ref) => (
+	<RadioGroupPrimitive.Item
+		ref={ref}
+		className={cn(
+			"aspect-square h-5 w-5 rounded-full border border-gray-300 text-primary transition-all cursor-pointer",
+			"focus:outline-none focus-visible:ring-2 focus-visible:ring-text-primary focus-visible:ring-offset-2",
+			"data-[state=checked]:border-text-primary data-[state=checked]:border data-[state=checked]:bg-transparent", // สไตล์วงกลมซ้อน
+			"disabled:cursor-not-allowed disabled:opacity-50",
+			className,
+		)}
+		{...props}
+	>
+		<RadioGroupPrimitive.Indicator className="flex items-center justify-center h-full w-full relative after:content-[''] after:block after:h-2.75 after:w-2.75 after:rounded-full after:bg-text-primary" />
+	</RadioGroupPrimitive.Item>
+));
+RadioItem.displayName = RadioGroupPrimitive.Item.displayName;
+
+export { RadioItem };

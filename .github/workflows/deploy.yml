@@ -1,0 +1,188 @@
+name: Deploy to DigitalOcean App Platform
+
+on:
+  push:
+    branches:
+      - development
+      # - staging
+      # - qa
+      # - main
+  workflow_dispatch:
+
+env:
+  REGISTRY: registry.digitalocean.com
+  IMAGE_NAME: medimatch-web
+  REGISTRY_NAME: mediact-tech
+
+jobs:
+  build-and-deploy:
+    environment: ${{ (github.ref_name == 'main' && 'production') || (github.ref_name == 'staging' && 'staging') || (github.ref_name == 'qa' && 'qa') || 'development' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.ORG_GITHUB_TOKEN }}
+          fetch-depth: 2
+
+      - name: Check if commit is from GitHub Action
+        id: check-commit
+        run: |
+          # Get the latest commit author email
+          COMMIT_AUTHOR=$(git log -1 --pretty=format:"%ae")
+          echo "Commit author: $COMMIT_AUTHOR"
+          
+          # Skip if this commit is from GitHub Action to avoid infinite loop
+          if [[ "$COMMIT_AUTHOR" == "action@github.com" ]]; then
+            echo "skip=true" >> $GITHUB_OUTPUT
+            echo "Skipping GitHub Action commit to avoid infinite loop"
+          else
+            echo "skip=false" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Install doctl
+        if: steps.check-commit.outputs.skip == 'false'
+        uses: digitalocean/action-doctl@v2
+        with:
+          token: ${{ secrets.DIGITALOCEAN_ACCESS_TOKEN }}
+      
+      - name: Set environment variables based on branch
+        id: set-env
+        if: steps.check-commit.outputs.skip == 'false'
+        env:
+          GITHUB_REF_NAME: ${{ github.ref_name }}
+        run: |
+          if [[ "$GITHUB_REF_NAME" == "development" ]]; then
+            echo "ENV_NAME=development" >> $GITHUB_ENV
+          elif [[ "$GITHUB_REF_NAME" == "staging" ]]; then
+            echo "ENV_NAME=staging" >> $GITHUB_ENV
+          elif [[ "$GITHUB_REF_NAME" == "qa" ]]; then
+            echo "ENV_NAME=qa" >> $GITHUB_ENV
+          elif [[ "$GITHUB_REF_NAME" == "main" ]]; then
+            echo "ENV_NAME=production" >> $GITHUB_ENV
+          fi
+          
+          # Generate timestamp suffix for image tag
+          TIMESTAMP=$(date -u +"%Y%m%d-%H%M%S")
+          echo "TIMESTAMP=$TIMESTAMP" >> $GITHUB_ENV
+
+      - name: Log in to DigitalOcean Container Registry
+        if: steps.check-commit.outputs.skip == 'false'
+        run: doctl registry login --expiry-seconds 1200
+
+      - name: Bump version and get new version
+        id: version
+        if: env.ENV_NAME == 'development' && steps.check-commit.outputs.skip == 'false'
+        run: |
+          # Get current version
+          CURRENT_VERSION=$(jq -r '.version' package.json)
+          echo "Current version: $CURRENT_VERSION"
+          
+          # Bump patch version (x.y.z -> x.y.z+1)
+          MAJOR=$(echo $CURRENT_VERSION | cut -d. -f1)
+          MINOR=$(echo $CURRENT_VERSION | cut -d. -f2)
+          PATCH=$(echo $CURRENT_VERSION | cut -d. -f3)
+          NEW_PATCH=$((PATCH + 1))
+          NEW_VERSION="$MAJOR.$MINOR.$NEW_PATCH"
+          
+          echo "New version: $NEW_VERSION"
+          
+          # Update package.json with new version
+          jq --arg new_version "$NEW_VERSION" '.version = $new_version' package.json > package.tmp.json && mv package.tmp.json package.json
+          
+          # Set version in environment for all subsequent steps
+          echo "VERSION=$NEW_VERSION" >> $GITHUB_ENV
+
+      - name: Get current version for production
+        if: env.ENV_NAME != 'development' && steps.check-commit.outputs.skip == 'false'
+        run: |
+          # Get current version without bumping
+          CURRENT_VERSION=$(jq -r '.version' package.json)
+          echo "Using current version: $CURRENT_VERSION"
+          
+          # Set version in environment for all subsequent steps
+          echo "VERSION=$CURRENT_VERSION" >> $GITHUB_ENV
+
+      - name: Replace environment variables with secrets
+        if: steps.check-commit.outputs.skip == 'false'
+        run: |
+          cp deployment/environment/${{ env.ENV_NAME }}.env deployment/environment/temp.env
+          sed -i 's|<NEXT_PUBLIC_VERSION>|${{ env.VERSION }}-${{ env.TIMESTAMP }}|' deployment/environment/temp.env
+          
+      - name: Build container image
+        if: steps.check-commit.outputs.skip == 'false'
+        run: |
+          docker build \
+            --platform linux/amd64 \
+            -t ${{ env.REGISTRY }}/${{ env.REGISTRY_NAME }}/${{ env.IMAGE_NAME }}:${{ env.ENV_NAME }}-${{ env.VERSION }}-${{ env.TIMESTAMP }} \
+            --build-arg ENV_FILE=temp \
+            -f ./deployment/Dockerfile \
+            .
+
+      - name: Clean up temporary environment file
+        if: steps.check-commit.outputs.skip == 'false'
+        run: |
+          rm -f deployment/environment/temp.env
+
+      - name: Push image to DigitalOcean Container Registry
+        if: steps.check-commit.outputs.skip == 'false'
+        run: |
+          docker push ${{ env.REGISTRY }}/${{ env.REGISTRY_NAME }}/${{ env.IMAGE_NAME }}:${{ env.ENV_NAME }}-${{ env.VERSION }}-${{ env.TIMESTAMP }}
+
+      - name: Commit and push version bump
+        if: env.ENV_NAME == 'development' && steps.check-commit.outputs.skip == 'false'
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add package.json
+          git commit -m "chore: bump version to ${{ env.VERSION }}"
+          git push
+
+      - name: Deploy to DigitalOcean App Platform
+        if: steps.check-commit.outputs.skip == 'false'
+        run: |
+          # Get current app spec and debug structure
+          doctl apps get ${{ vars.DO_APP_ID }} --output json | jq '.[0].spec' > current-spec.json
+          echo "=== Current app spec structure ==="
+          cat current-spec.json | jq '.'
+          
+          # Fix empty authority objects before updating
+          echo "=== Fixing empty authority objects ==="
+          jq '
+            if .ingress.rules then
+              .ingress.rules |= map(
+                if .match.authority == {} then
+                  .match.authority = {"exact": "${{ vars.APP_DOMAIN }}"}
+                else
+                  .
+                end
+              )
+            else
+              .
+            end
+          ' current-spec.json > fixed-spec.json
+          
+          echo "=== Fixed authority values ==="
+          cat fixed-spec.json | jq '.ingress.rules[].match.authority'
+          
+          # Update only the specific service's image tag directly in JSON with version suffix
+          jq --arg service_name "${{ env.IMAGE_NAME }}" \
+             --arg registry "${{ env.REGISTRY_NAME }}" \
+             --arg repository "${{ env.IMAGE_NAME }}" \
+             --arg tag "${{ env.ENV_NAME }}-${{ env.VERSION }}-${{ env.TIMESTAMP }}" \
+          '(.services | map(if .name == $service_name then 
+            .image.registry = $registry | 
+            .image.repository = $repository | 
+            .image.tag = $tag 
+          else . end)) as $updated_services |
+          . + {services: $updated_services}' \
+            fixed-spec.json > updated-spec.json
+          
+          echo "=== Updated app spec ==="
+          cat updated-spec.json | jq '.'
+          
+          # Update app with the modified spec
+          doctl apps update ${{ vars.DO_APP_ID }} --spec updated-spec.json

@@ -1,0 +1,40 @@
+{
+	"tab": {
+		"pending": "รอดำเนินการ ({{count}})",
+		"hired": "รับเข้าทำงานแล้ว ({{count}})"
+	},
+	"hiring_position": {
+		"label": "ตำแหน่งที่รับ"
+	},
+	"table": {
+		"empty": "ไม่มีผู้สมัคร",
+		"column": {
+			"name": "ชื่อ",
+			"max_experiences": "ประสบการณ์สูงสุด",
+			"fit_score": "คะแนนความเหมาะสม",
+			"specialities": "ความเชี่ยวชาญ",
+			"action": "การดำเนินการ"
+		},
+		"reviews": "({{count}} รีวิว)",
+		"experience": "ประสบการณ์: {{years}} ปี, {{months}} เดือน",
+		"view_cv": "ดู CV ฉบับเต็ม"
+	},
+	"filter": {
+		"button": "กรอง",
+		"title": "ตัวกรอง",
+		"specialty": {
+			"label": "ความเชี่ยวชาญ",
+			"placeholder": "ค้นหาความเชี่ยวชาญ"
+		},
+		"user_level": {
+			"label": "ระดับผู้ใช้",
+			"level_1": "ระดับ 1",
+			"level_2": "ระดับ 2",
+			"level_3": "ระดับ 3"
+		},
+		"fit_score": {
+			"label": "คะแนนความเหมาะสม"
+		},
+		"apply": "นำไปใช้"
+	}
+}

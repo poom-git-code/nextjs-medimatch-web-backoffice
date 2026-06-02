@@ -1,0 +1,143 @@
+{
+	"edit_job": "แก้ไขงาน",
+	"job_id": "Job ID: {{code}}",
+	"job_details": "รายละเอียดงาน",
+	"department_name": "ชื่อแผนก",
+	"unit": "หน่วยงาน",
+	"sub_unit": "หน่วยงานย่อย",
+	"unauthorized": "ไม่มีสิทธิ์เข้าถึง",
+	"job_type_name": "พาร์ทไทม์",
+	"target_and_setting": {
+		"title": "กลุ่มเป้าหมายและการตั้งค่า",
+		"description": "(ข้อมูลนี้จะไม่แสดงให้ผู้สมัครเห็น)"
+	},
+	"candidate_level_required": "ระดับผู้สมัครที่ต้องการ",
+	"posting_schedule": "ตารางการโพสต์",
+	"closing_conditions": "เงื่อนไขการปิด",
+	"form": {
+		"job_details": {
+			"department": "แผนก",
+			"job_title": "ชื่อตำแหน่งงาน",
+			"required_positions": "จำนวนตำแหน่งที่ต้องการ",
+			"job_description": "รายละเอียดงาน",
+			"work_date": "วันทำงาน",
+			"shift_type": "ประเภทกะ",
+			"start_time": "เวลาเริ่ม",
+			"end_time": "เวลาสิ้นสุด",
+			"minimum_wage": "ค่าจ้างขั้นต่ำ",
+			"maximum_wage": "ค่าจ้างสูงสุด",
+			"currency": "สกุลเงิน",
+			"wage_type": "ประเภทค่าจ้าง",
+			"dont_show_job_details": "ไม่แสดงค่าตอบแทนในรายละเอียดงาน",
+			"role": "บทบาท",
+			"years_experience": "ประสบการณ์ (ปี)",
+			"years": "ปี",
+			"specialty": "ความเชี่ยวชาญ",
+			"sub_specialty": "ความเชี่ยวชาญย่อย",
+			"unit_type": "ประเภทหน่วยงาน",
+			"unit": "หน่วยงาน",
+			"sub_unit": "หน่วยงานย่อย",
+			"role_experiences": "บทบาทและประสบการณ์",
+			"time_schedule": "เวลาและตารางงาน",
+			"working_unit": "หน่วยงานที่ทำงาน",
+			"compensation": "ค่าตอบแทน"
+		},
+		"target_and_setting": {
+			"loop_1": {
+				"title": "แผนกเดียวกัน (ฟรี)"
+			},
+			"loop_2": {
+				"title": "อดีตพนักงาน (ฟรี)"
+			},
+			"loop_3": {
+				"title": "ผู้ใช้ Mediact ที่มีคุณสมบัติ"
+			},
+			"switch_audience_unfilled": "สลับไปกลุ่มเป้าหมายถัดไปหากยังไม่เต็ม",
+			"wait_time_minutes": "(รอ {{minutes}} นาทีก่อนรอบถัดไป)",
+			"minimum_candidate_level_required": "ระดับผู้สมัครที่ต้องการ",
+			"level": {
+				"level_1": {
+					"title": "ระดับ 1: สมาชิกพื้นฐาน",
+					"description": "โปรไฟล์ยืนยันแล้ว"
+				},
+				"level_2": {
+					"title": "ระดับ 2: ใบอนุญาตยืนยันแล้ว",
+					"description": "โปรไฟล์และใบอนุญาตยืนยันแล้ว (พร้อมทำงาน)"
+				},
+				"level_3": {
+					"title": "ระดับ 3: สมาชิกพรีเมียม",
+					"description": "โปรไฟล์ ใบอนุญาต และผู้เชี่ยวชาญยืนยันแล้ว (ผู้สมัครชั้นนำ)"
+				}
+			},
+			"posting_schedule": {
+				"instant_posting": "โพสต์ทันที",
+				"schedule_later": "ตั้งเวลาโพสต์",
+				"start_date": "วันเริ่ม : {{date}} - {{time}}"
+			},
+			"closing_conditions": {
+				"close_when_filled": "ปิดเมื่อตำแหน่งเต็ม",
+				"close_when_expired": "ปิดเมื่อหมดเวลา"
+			}
+		}
+	},
+	"placeholder": {
+		"job_details": {
+			"minimum_wage": "ขั้นต่ำ",
+			"maximum_wage": "สูงสุด",
+			"currency": "THB",
+			"wage_type": "/ชั่วโมง"
+		}
+	},
+	"error": {
+		"minWage": "กรุณากรอกค่าจ้างขั้นต่ำ",
+		"maxWage": "กรุณากรอกค่าจ้างสูงสุด",
+		"currency": "กรุณาเลือกสกุลเงิน",
+		"wageType": "กรุณาเลือกประเภทค่าจ้าง",
+		"maxSalaryMustBe": "ค่าจ้างสูงสุดต้องมากกว่าค่าจ้างขั้นต่ำ",
+		"candidateLevels": "กรุณาเลือกระดับ"
+	},
+	"button": {
+		"back": "กลับ",
+		"review_before_submit": "ตรวจสอบก่อนส่ง"
+	},
+	"dialog": {
+		"title": "ตรวจสอบการแก้ไขงาน",
+		"reviewJob": {
+			"work_date": "วันทำงาน : {{date}}",
+			"work_time": "เวลาทำงาน : {{start_time}} - {{end_time}}",
+			"job_description": "รายละเอียดงาน",
+			"department_name": "ชื่อแผนก",
+			"working_unit": "หน่วยงาน",
+			"role": "บทบาท",
+			"years_experiences": "ประสบการณ์ (ปี)",
+			"required_positions": "จำนวนตำแหน่ง",
+			"wage": "ค่าจ้าง(THB)",
+			"specialities_sub_specialities": "ความเชี่ยวชาญ-ความเชี่ยวชาญย่อย",
+			"target_audience": "กลุ่มเป้าหมาย",
+			"wait_time_next_audience_label": "(รอ {{minutes}} นาทีก่อนรอบถัดไป)",
+			"posting_schedule": "ตารางการโพสต์",
+			"closing_conditions": "เงื่อนไขการปิด",
+			"posting_start_date": "วันเริ่ม : {{date}} - {{time}}",
+			"posting_expire_date": "วันหมดอายุ : {{date}} - {{time}}",
+			"editabelCredentials": "ข้อมูลที่แก้ไขได้",
+			"minimum_candidate_level_required": "ระดับผู้สมัครขั้นต่ำที่ต้องการ",
+			"level": "ระดับ",
+			"wage_user_level": "ค่าจ้างและระดับผู้ใช้ยังปรับแต่งได้หลังจากโพสต์",
+			"positions": "{{positions}} ตำแหน่ง",
+			"perType": {
+				"per_hour": "/ชั่วโมง",
+				"per_day": "/วัน"
+			}
+		},
+		"footer": {
+			"back_to_edit": "กลับไปแก้ไข",
+			"preview": "ดูตัวอย่าง",
+			"submit_changes": "ส่งการแก้ไข"
+		}
+	},
+	"toast": {
+		"success": "แก้ไขงานสำเร็จ",
+		"success_description": "คุณถูกย้ายไปหน้าสถานะเพื่อติดตามคำขอนี้",
+		"error": "แก้ไขล้มเหลว"
+	}
+}

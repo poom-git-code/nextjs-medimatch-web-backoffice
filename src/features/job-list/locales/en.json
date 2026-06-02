@@ -1,0 +1,62 @@
+{
+	"job_list": "Job List",
+	"subtitle_supervisor": "Manage your department's Part-Time Jobs",
+	"create_job": "Create Job",
+	"unlimited": "Unlimited",
+	"toast": {
+		"error": "The package information cannot be retrieved at this time."
+	},
+	"filter": {
+		"search_placeholder_admin": "Search Job ID, Job title",
+		"search_placeholder_supervisor": "Search Job",
+		"status": "Status",
+		"filter": "Filter",
+		"job_type": "Job Type",
+		"all": "All",
+		"filter_title": "Filters",
+		"department": "Department",
+		"apply": "Apply",
+		"clear": "Clear"
+	},
+	"status": {
+		"open": "Open",
+		"pre_schedule": "Pre-Schedule",
+		"pending": "Pending",
+		"closed": "Closed",
+		"rejected": "Rejected"
+	},
+	"table": {
+		"empty_admin": "No jobs yet.",
+		"empty_supervisor": "You haven't created any jobs yet.",
+		"empty_no_match": "No jobs match your filters.",
+		"error_message": "Failed to load jobs. Please try again.",
+		"refresh": "Retry",
+		"job_id": "Job ID",
+		"department": "Department",
+		"job_title": "Job Title",
+		"status": "Status",
+		"job_type": "Job Type",
+		"hired_target": "Hired / Target",
+		"created_at": "Created on",
+		"actions": "Actions",
+		"applicants": "Applicants"
+	},
+	"model": {
+		"create_job": "Create Job",
+		"select_job_type": "Select Job Type",
+		"part_time": "Part-Time",
+		"full_time": "Full-Time",
+		"choose_package_use": "Choose Package to use",
+		"no_package": "No Packag",
+		"cancel": "Cancel",
+		"next": "Next",
+		"card": {
+			"position_hiring": "Position Hiring",
+			"job_posts": "Job Posts"
+		},
+		"validation": {
+			"select_job_type": "Please select a job type before proceeding",
+			"select_package": "Please select a package before proceeding"
+		}
+	}
+}

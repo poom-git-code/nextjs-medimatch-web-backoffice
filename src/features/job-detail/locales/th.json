@@ -1,0 +1,76 @@
+{
+	"title": "{{title}}",
+	"job_title_label": "ชื่องาน :",
+	"job_id": "Job ID :",
+	"create_date": "วันที่สร้าง :",
+	"create_by": "สร้างโดย :",
+	"job_edit_history": "ประวัติการแก้ไขงาน",
+	"edit": "แก้ไข",
+	"hint_text_label": "ข้อมูลที่แก้ไขได้ :",
+	"hint_text_value": "ค่าจ้างและระดับผู้สมัครยังปรับได้หลังประกาศ",
+	"rejection_notice": {
+		"title": "งานนี้ถูกปฏิเสธแล้ว"
+	},
+	"target_audience": {
+		"active_label": "Loop {{loop}} · กำลังเผยแพร่",
+		"original_label": "Loop 1 · ตั้งไว้ตอนสร้าง",
+		"active_tooltip": "กำลังเผยแพร่ให้กลุ่มผู้รับนี้อยู่"
+	},
+	"tabs": {
+		"job_details": "รายละเอียดงาน",
+		"total_applicants": "ผู้สมัครทั้งหมด ({{count}})"
+	},
+	"status": {
+		"pending": "รอดำเนินการ",
+		"pending_approval": "รออนุมัติ",
+		"pending_schedule": "รอกำหนดการ",
+		"open": "เปิดรับสมัคร",
+		"closed": "ปิดรับสมัคร",
+		"cancelled": "ยกเลิก",
+		"expired": "หมดเวลา",
+		"rejected": "ถูกปฏิเสธ"
+	},
+	"button": {
+		"approve_job": "อนุมัติงาน",
+		"reject_job": "ปฏิเสธงาน"
+	},
+	"history_modal": {
+		"title": "ประวัติการแก้ไขงาน",
+		"edited_count": "งานนี้ถูกแก้ไขแล้ว {{count}} ครั้ง",
+		"empty": {
+			"title": "ยังไม่มีประวัติการแก้ไข",
+			"description": "งานนี้ยังไม่ได้รับการแก้ไขนับตั้งแต่ประกาศ"
+		},
+		"close": "ปิด",
+		"by": "โดย",
+		"has_been_changed_to": "ถูกแก้ไขเป็น",
+		"yes": "ใช่",
+		"no": "ไม่",
+		"level_value": "Level {{levels}}",
+		"field": {
+			"min_wage": "ค่าจ้างขั้นต่ำ",
+			"max_wage": "ค่าจ้างสูงสุด",
+			"candidate_levels": "ระดับผู้สมัคร"
+		},
+		"wage_type": {
+			"per_hour": "ต่อชั่วโมง",
+			"per_day": "ต่อวัน"
+		},
+		"wage_suffix": {
+			"per_hour": "/ชั่วโมง",
+			"per_day": "/วัน"
+		}
+	},
+	"model": {
+		"approve_job": {
+			"title": "แพ็กเกจ & อนุมัติการโพสต์งาน",
+			"description": "เลือกแพ็กเกจเพื่อหักเครดิตสำหรับโพสต์นี้ งานจะเผยแพร่ทันทีหลังสร้าง"
+		},
+		"reject_job": {
+			"title": "ยืนยันการปฏิเสธ",
+			"description": "คุณแน่ใจหรือไม่ว่าต้องการปฏิเสธงานนี้?",
+			"label": "เหตุผลในการปฏิเสธ",
+			"placeholder": "เหตุผลในการปฏิเสธคำของาน"
+		}
+	}
+}

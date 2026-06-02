@@ -1,0 +1,24 @@
+{
+	"title": "Urgent Resgester Nurse Required",
+	"job_title_label": "Job Title :",
+	"job_id": "Job ID :",
+	"create_date": "Create Date :",
+	"create_by": "Create by :",
+	"job_edit_history": "Job edit history",
+	"button": {
+		"approve_job": "Approve Job",
+		"reject_job": "Reject Job"
+	},
+	"model": {
+		"approve_job": {
+			"title": "Package & Approve Job Posting",
+			"description": "Select a package to deduct credits for this post. Job will go live instantly after creation."
+		},
+		"reject_job": {
+			"title": "Confirm rejection",
+			"description": "Are you sure you want to reject this job?",
+			"label": "Rejection Reasons",
+			"placeholder": "Reason for Job request rejection"
+		}
+	}
+}

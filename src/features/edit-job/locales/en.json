@@ -1,0 +1,143 @@
+{
+	"edit_job": "Edit Job",
+	"job_id": "Job ID: {{code}}",
+	"job_details": "Job Details",
+	"department_name": "Department Name",
+	"unit": "Unit",
+	"sub_unit": "Sub-unit",
+	"unauthorized": "Unauthorized",
+	"job_type_name": "Part-Time",
+	"target_and_setting": {
+		"title": "Target Audience & Setting",
+		"description": "(This information will not be visible to candidates.)"
+	},
+	"candidate_level_required": "Candidate Level Required",
+	"posting_schedule": "Posting Schedule",
+	"closing_conditions": "Closing Conditions",
+	"form": {
+		"job_details": {
+			"department": "Department",
+			"job_title": "Job Title",
+			"required_positions": "Required Positions",
+			"job_description": "Job Description",
+			"work_date": "Work Date",
+			"shift_type": "Shift Type",
+			"start_time": "Start Time",
+			"end_time": "End Time",
+			"minimum_wage": "Minimum Wage",
+			"maximum_wage": "Maximum Wage",
+			"currency": "Currency",
+			"wage_type": "Wage Type",
+			"dont_show_job_details": "Don't show compensation in job details",
+			"role": "Role",
+			"years_experience": "Years of Experience",
+			"years": "Year(s)",
+			"specialty": "Specialty",
+			"sub_specialty": "Sub-Specialty",
+			"unit_type": "Unit Type",
+			"unit": "Unit",
+			"sub_unit": "Sub-Unit",
+			"role_experiences": "Role & Experiences",
+			"time_schedule": "Time & schedule",
+			"working_unit": "Working Unit",
+			"compensation": "Compensation"
+		},
+		"target_and_setting": {
+			"loop_1": {
+				"title": "Same Department (Free)"
+			},
+			"loop_2": {
+				"title": "Former Staff (Free)"
+			},
+			"loop_3": {
+				"title": "Qualified Mediact Users"
+			},
+			"switch_audience_unfilled": "Auto-move to the next Target Audience if not filled",
+			"wait_time_minutes": "(Waits {{minutes}} mins before next cycle)",
+			"minimum_candidate_level_required": "Candidate Level Required",
+			"level": {
+				"level_1": {
+					"title": "Level 1: Basic Member",
+					"description": "Verified Profile"
+				},
+				"level_2": {
+					"title": "Level 2: Verified License",
+					"description": "Verified Profile and License (Ready to Work)"
+				},
+				"level_3": {
+					"title": "Level 3: Premium Member",
+					"description": "Verified Profile, License, and Specialist (Top-tier Candidates)"
+				}
+			},
+			"posting_schedule": {
+				"instant_posting": "Instant posting",
+				"schedule_later": "Schedule for later",
+				"start_date": "Start Date : {{date}} - {{time}}"
+			},
+			"closing_conditions": {
+				"close_when_filled": "Close when filled",
+				"close_when_expired": "Close when expired"
+			}
+		}
+	},
+	"placeholder": {
+		"job_details": {
+			"minimum_wage": "Minimum",
+			"maximum_wage": "Maximum",
+			"currency": "THB",
+			"wage_type": "/hour"
+		}
+	},
+	"error": {
+		"minWage": "Enter Minimum Wage",
+		"maxWage": "Enter Maximum Wage",
+		"currency": "Enter Currency",
+		"wageType": "Enter Wage Type",
+		"maxSalaryMustBe": "Max salary must be greater than min salary",
+		"candidateLevels": "Level Required"
+	},
+	"button": {
+		"back": "Back",
+		"review_before_submit": "Review Before Submit"
+	},
+	"dialog": {
+		"title": "Review Your Job Edit",
+		"reviewJob": {
+			"work_date": "Work Date : {{date}}",
+			"work_time": "Work Time : {{start_time}} - {{end_time}}",
+			"job_description": "Job Description",
+			"department_name": "Department Name",
+			"working_unit": "Working unit",
+			"role": "Role",
+			"years_experiences": "Years of Experiences",
+			"required_positions": "Required Positions",
+			"wage": "Wage(THB)",
+			"specialities_sub_specialities": "Specialities-Sub Specialities",
+			"target_audience": "Target Audience",
+			"wait_time_next_audience_label": "(Waits {{minutes}} mins before next cycle)",
+			"posting_schedule": "Posting Schedule",
+			"closing_conditions": "Closing Conditions",
+			"posting_start_date": "Start Date : {{date}} - {{time}}",
+			"posting_expire_date": "Posting Expire Date : {{date}} - {{time}}",
+			"editabelCredentials": "Editable Credentials",
+			"minimum_candidate_level_required": "Minimum Candidate Level Required",
+			"level": "Level",
+			"wage_user_level": "Wage and User Level remain adjustable after posting.",
+			"positions": "{{positions}} Positions",
+			"perType": {
+				"per_hour": "/Hour",
+				"per_day": "/Day"
+			}
+		},
+		"footer": {
+			"back_to_edit": "Back To Edit",
+			"preview": "Preview",
+			"submit_changes": "Submit changes"
+		}
+	},
+	"toast": {
+		"success": "Job Edited Successfully",
+		"success_description": "You've been moved to the Status page to monitor this request.",
+		"error": "Edit Failed"
+	}
+}

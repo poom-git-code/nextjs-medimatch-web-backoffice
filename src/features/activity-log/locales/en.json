@@ -1,0 +1,31 @@
+{
+  "title": "Activity Logs",
+  "filter": {
+    "action": "Action",
+    "start_date": "Start Date",
+    "end_date": "End Date",
+    "all": "All",
+    "edited_job": "Edited Job",
+    "downloaded_cv": "Downloaded CV",
+    "viewed_cv": "Viewed CV"
+  },
+  "action_type": {
+    "EDITED_JOB": "Edited Job",
+    "DOWNLOADED_CV": "Downloaded CV",
+    "VIEWED_CV": "Viewed CV"
+  },
+  "table": {
+    "job_id": "Job ID",
+    "department": "Department",
+    "by": "By",
+    "date": "Date",
+    "action": "Action",
+    "description": "Description",
+    "quota_used": "Quota used",
+    "empty_state": "No activity logs found.",
+    "error_message": "Something went wrong. Please try again later.",
+    "refresh": "Refresh Page",
+    "quota_dash": "-",
+    "quota_unit": "Quota"
+  }
+}

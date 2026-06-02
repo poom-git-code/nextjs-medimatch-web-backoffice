@@ -1,0 +1,9 @@
+{
+	"pending_requests": "Pending Requests",
+	"input": {
+		"search": {
+			"label": "Search",
+			"placeholder": "Search Job ID,Department"
+		}
+	}
+}

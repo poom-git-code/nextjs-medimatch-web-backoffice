@@ -1,0 +1,31 @@
+{
+  "title": "Activity Logs",
+  "filter": {
+    "action": "Action",
+    "start_date": "วันที่เริ่มต้น",
+    "end_date": "วันที่สิ้นสุด",
+    "all": "ทั้งหมด",
+    "edited_job": "แก้ไขงาน",
+    "downloaded_cv": "ดาวน์โหลด CV",
+    "viewed_cv": "ดู CV"
+  },
+  "action_type": {
+    "EDITED_JOB": "Edited Job",
+    "DOWNLOADED_CV": "Downloaded CV",
+    "VIEWED_CV": "Viewed CV"
+  },
+  "table": {
+    "job_id": "Job ID",
+    "department": "แผนก",
+    "by": "โดย",
+    "date": "วันที่",
+    "action": "Action",
+    "description": "รายละเอียด",
+    "quota_used": "Quota ที่ใช้",
+    "empty_state": "ไม่พบข้อมูล activity log",
+    "error_message": "เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง",
+    "refresh": "รีเฟรชหน้า",
+    "quota_dash": "-",
+    "quota_unit": "Quota"
+  }
+}

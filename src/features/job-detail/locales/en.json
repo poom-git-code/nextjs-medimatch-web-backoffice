@@ -1,0 +1,76 @@
+{
+	"title": "{{title}}",
+	"job_title_label": "Job Title :",
+	"job_id": "Job ID :",
+	"create_date": "Create Date :",
+	"create_by": "Created by :",
+	"job_edit_history": "Job edit history",
+	"edit": "Edit",
+	"hint_text_label": "Editable Credentials :",
+	"hint_text_value": "Wage and User Level remain adjustable after posting.",
+	"rejection_notice": {
+		"title": "This job has been rejected."
+	},
+	"target_audience": {
+		"active_label": "Loop {{loop}} · Active",
+		"original_label": "Loop 1 · Original",
+		"active_tooltip": "Currently broadcasting to this audience group"
+	},
+	"tabs": {
+		"job_details": "Job Details",
+		"total_applicants": "Total Applicants ({{count}})"
+	},
+	"status": {
+		"pending": "Pending",
+		"pending_approval": "Pending Approval",
+		"pending_schedule": "Pending Schedule",
+		"open": "Open",
+		"closed": "Closed",
+		"cancelled": "Cancel",
+		"expired": "Expired",
+		"rejected": "Rejected"
+	},
+	"button": {
+		"approve_job": "Approve Job",
+		"reject_job": "Reject Job"
+	},
+	"history_modal": {
+		"title": "Job edit history",
+		"edited_count": "This job has been edited {{count}} times.",
+		"empty": {
+			"title": "No edit history yet",
+			"description": "This job hasn't been modified since it was posted."
+		},
+		"close": "Close",
+		"by": "By",
+		"has_been_changed_to": "has been changed to",
+		"yes": "Yes",
+		"no": "No",
+		"level_value": "Level {{levels}}",
+		"field": {
+			"min_wage": "Minimum Salary",
+			"max_wage": "Maximum Salary",
+			"candidate_levels": "User Level"
+		},
+		"wage_type": {
+			"per_hour": "Per Hour",
+			"per_day": "Per Day"
+		},
+		"wage_suffix": {
+			"per_hour": "/Hour",
+			"per_day": "/Day"
+		}
+	},
+	"model": {
+		"approve_job": {
+			"title": "Package & Approve Job Posting",
+			"description": "Select a package to deduct credits for this post. Job will go live instantly after creation."
+		},
+		"reject_job": {
+			"title": "Confirm rejection",
+			"description": "Are you sure you want to reject this job?",
+			"label": "Rejection Reasons",
+			"placeholder": "Reason for Job request rejection"
+		}
+	}
+}

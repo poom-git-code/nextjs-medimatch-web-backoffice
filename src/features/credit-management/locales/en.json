@@ -1,0 +1,74 @@
+{
+	"my_package": "My Packages",
+	"unlimited": "Unlimited",
+	"view_all": "View all",
+	"no_active_package": "You don't have an active package.",
+	"my_packace": {
+		"card": {
+			"remaining_ft": "Job Post Remaining",
+			"remaining_pt": "Position Remaining",
+			"used_ft": "Job Post Used",
+			"used_pt": "Position Used",
+			"cv_viewing_quota": "CV Viewing Quota",
+			"hiring_position": "Position Hiring",
+			"job_posts": "Job Posts"
+		}
+	},
+	"tooltip": {
+		"package_duration": "Package Duration : {{Month}} Month"
+	},
+	"action_button": {
+		"close": "Close"
+	},
+	"model": {
+		"created_on": "Created on : {{date}}",
+		"credit_allocation": "Credit Allocation",
+		"hiring_position": "Hiring Position: {{credit}} Credit (Allows for one active listing).",
+		"job_postings": "Job Postings: {{credit}} Credit (Allows for one active listing).",
+		"cv_views": "{{role}} CV Views: {{credit}} Viewing Quota."
+	},
+	"credit_usage_history": "Credit Usage History",
+	"tab": {
+		"active": "Active",
+		"expired": "Expired"
+	},
+	"input": {
+		"search": {
+			"placeholder": "Search Package",
+			"label": "Search"
+		}
+	},
+	"filter": {
+		"filter_title": "Filters",
+		"job_type": "Job Type",
+		"department": "Department",
+		"select_department": "Select Department"
+	},
+	"package_card": {
+		"no_packages_available": "No Package Available",
+		"full_time": "Full-Time",
+		"part_time": "Part-Time"
+	},
+	"table": {
+		"job_id": "Job ID",
+		"package": "Package",
+		"department": "Department",
+		"job_type": "Job Type",
+		"type": "Type",
+		"credit": "Credit",
+		"balance": "Balance",
+		"job_title": "Job Title",
+		"requested_by": "Requested by",
+		"created_on": "Created on",
+		"incoming": "In",
+		"outgoing": "Out"
+	},
+	"button": {
+		"filter": "Filter",
+		"export_csv": "Export to CSV"
+	},
+	"message": {
+		"download_success": "Download Success",
+		"download_failed": "Download Failed"
+	}
+}

@@ -1,0 +1,235 @@
+{
+	"create_job": "Create Job",
+	"request_id": "Request ID: {{id}}",
+	"job_details": "Job Details",
+	"department_name": "Department Name",
+	"unit_type": "Unit Type",
+	"unit": "Unit",
+	"sub_unit": "Sub-unit",
+	"target_and_setting": {
+		"title": "Target Audience & Setting ",
+		"description": "(This information will not be visible to candidates.)"
+	},
+	"candidate_level_required": "Candidate Level Required",
+	"posting_schedule": "Posting Schedule",
+	"closing_conditions": "Closing Conditions",
+	"form": {
+		"job_details": {
+			"department": "Department",
+			"job_title": "Job Title",
+			"required_positions": "Required Positions",
+			"job_description": "Job Description",
+			"work_date": "Start Date",
+			"shift_type": "Shift Type",
+			"start_time": "Start Time",
+			"end_time": "End Time",
+			"minimum_wage": "Minimum Wage",
+			"maximum_wage": "Maximum Wage",
+			"currency": "Currency",
+			"wage_type": "Wage Type",
+			"dont_show_job_details": "Don't show compensation in job details",
+			"role": "Role",
+			"years_experience": "Years of Experience",
+			"specialty": "Specialty",
+			"sub_specialty": "Sub-Specialty",
+			"unit_type": "Unit Type",
+			"unit_type": "Unit Type",
+	"unit": "Unit",
+			"sub_unit": "Sub-Unit",
+			"role_experiences": "Role & Experiences",
+			"time_schedule": "Time & schedule",
+			"working_unit": "Working Unit",
+			"compensation": "ค่าตอบแทน"
+		},
+		"target_and_setting": {
+			"loop_1": {
+				"title": "Same Department (Free)",
+				"description": "Notifications will only be sent to users within your department.",
+				"wait_time_next_audience": {
+					"title": "Wait Time Next Audience",
+					"description": "The system will wait between cycles for each target audience."
+				}
+			},
+			"loop_2": {
+				"title": "Former Staff (Free)",
+				"description": "Send notifications to staff who have previously worked with your unit.",
+				"start": "Waiting"
+			},
+			"loop_3": {
+				"title": "Qualified Mediact Users",
+				"credit": "{{credit}} Credit / {{person}} Person",
+				"description": "Notify all users whose skills and experiences match your requirements.",
+				"start": "Waiting"
+			},
+			"switch_audience_unfilled": "Switch to next audience if unfilled",
+			"candidate_level_required": {
+				"level_1": {
+					"title": "Level 1: Basic Member",
+					"description": "Verified Profile"
+				},
+				"level_2": {
+					"title": "Level 2: Verified License",
+					"description": "Verified License (Ready to Work)"
+				},
+				"level_3": {
+					"title": "Level 3: Premium Member",
+					"description": "Verified Specialist (Top-tier Candidates)"
+				}
+			},
+			"posting_schedule": {
+				"redio": {
+					"instant_posting": "Instant posting",
+					"schedule_later": "Schedule for later"
+				},
+				"start_date": "Start Date",
+				"start_time": "Start Time"
+			},
+			"closing_conditions": {
+				"redio": {
+					"close_when_filled": "Close when filled",
+					"close_when_expired": "Close when expired"
+				},
+				"expiry_date": "Expiry Date",
+				"expiry_time": "Expiry Time"
+			},
+			"minimum_candidate_level_required": "Candidate Level Required",
+			"level": {
+				"level_1": {
+					"title": "Level 1: Basic Member",
+					"description": "Verified Profile"
+				},
+				"level_2": {
+					"title": "Level 2: Verified License",
+					"description": "Verified Profile and License (Ready to Work)"
+				},
+				"level_3": {
+					"title": "Level 3: Premium Member",
+					"description": "Verified Profile, License, and Specialist (Top-tier Candidates)"
+				}
+			}
+		}
+	},
+	"placeholder": {
+		"job_details": {
+			"department": "Select department",
+			"job_title": "Enter Job Title",
+			"required_positions": "Enter Required Positions",
+			"job_description": "Enter job description and requirement",
+			"work_date": "Select Date",
+			"shift_type": "Select Shift Type",
+			"start_time": "Start Time ",
+			"end_time": "End Time ",
+			"minimum_wage": "Minimum ",
+			"maximum_wage": "Maximum",
+			"currency": "THB",
+			"wage_type": "/hour",
+			"role": "Select Role",
+			"years_experience": "Select year range",
+			"specialty": "Select specialty",
+			"sub_specialty": "Select Sub specialty",
+			"unit_type": "Select Unit Type",
+			"unit": "Select Unit",
+			"sub_unit": "Select Sub Unit"
+		},
+		"target_and_setting": {
+			"posting_schedule": {
+				"start_date": "Select Date",
+				"start_time": "Select Time"
+			},
+			"closing_conditions": {
+				"expiry_date": "Select Date",
+				"expiry_time": "Select Time"
+			},
+			"loop_1": {
+				"wait_time_next_audience": {
+					"title": "Select Minutes"
+				}
+			}
+		}
+	},
+	"button": {
+		"back": "Back",
+		"clear": "Clear",
+		"review_before_submit": "Review Before Submit"
+	},
+	"error": {
+		"department": "Enter Department",
+		"title": "Enter Job Title",
+		"description": "Enter job description and requirement",
+		"requiredPositions": "Enter number positions",
+		"workDate": "Enter Date",
+		"startTime": "Enter Time",
+		"endTime": "Enter Time",
+		"shiftType": "Enter Shift Type",
+		"maxSalaryMustBe": "Max salary must be greater than min salary",
+		"minWage": "Enter Minimum Wage",
+		"maxWage": "Enter Maximum Wage",
+		"currency": "Enter Currency",
+		"wageType": "Enter Wage Type",
+		"roleId": "Enter Role",
+		"yearsExperience": "Enter Years Experience",
+		"specialtyIds": "Enter Specialty",
+		"subSpecialtyIds": "Enter Sub Specialty",
+		"scheduleStartDate": "Enter Date",
+		"scheduleStartTime": "Enter Time",
+		"scheduleExpireDate": "Enter Date",
+		"scheduleExpireTime": "Enter Time",
+		"unitType": "Enter Unit Type",
+		"waitTimeNextAudience": "Enter Minutes",
+		"candidateLevels": "Level Required"
+	},
+	"dialog": {
+		"title": "Review Your Job Post",
+		"reviewJob": {
+			"work_date": "Work Date : {{date}}",
+			"work_time": "Work Time : {{start_time}} - {{end_time}}",
+			"job_description": "Job Description",
+			"department_name": "Department Name",
+			"working_unit": "Working unit",
+			"role": "Role",
+			"years_experiences": "Years of Experiences",
+			"years": "Year(s)",
+			"required_positions": "Required Positions",
+			"wage": "Wage(THB)",
+			"specialities_sub_specialities": "Specialities-Sub Specialities",
+			"target_audience": "Target Audience",
+			"wait_time_next_audience_label": "(รอ {{minutes}} นาทีก่อนรอบถัดไป)",
+			"posting_schedule": "Posting Schedule",
+			"closing_conditions": "Closing Conditions",
+			"posting_start_date": "Start Date : {{date}} - {{time}}",
+			"posting_expire_date": "Posting Expire Date : {{date}} - {{time}}",
+			"editabelCredentials": "Editable Credentials",
+			"minimum_candidate_level_required": "Minimum Candidate Level Required",
+			"level": "Level",
+			"wage_user_level": "Wage and User Level remain adjustable after posting.",
+			"positions": "{{positions}} Positions",
+			"perType": {
+				"per_hour": "/Hour",
+				"per_day": "/Day"
+			}
+		},
+		"creditDeduction": {
+			"credits_will": "Credits will be not deducted upon posting",
+			"credit_required": "Credit required",
+			"remaining_balance": "Remaining Balance",
+			"credits": "credits"
+		},
+		"footer": {
+			"next": "Next",
+			"preview": "Preview",
+			"back": "Back",
+			"post_job": "Post job",
+			"back_to_edit": "Back To Edit",
+			"submit_request": "Submit Request"
+		},
+		"formStepper": {
+			"review": "Review Job Details",
+			"credit": "Credit deduction & Post job"
+		}
+	},
+	"toast": {
+		"success": "Job created successfully",
+		"successSupervisor": "Job submitted for approval",
+		"error": "Create Fail"
+	}
+}

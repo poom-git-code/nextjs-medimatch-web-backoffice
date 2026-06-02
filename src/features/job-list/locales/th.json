@@ -1,0 +1,62 @@
+{
+	"job_list": "รายการงาน",
+	"subtitle_supervisor": "จัดการงาน Part-Time ของแผนกคุณ",
+	"create_job": "สร้างงาน",
+	"unlimited": "ไม่จำกัด",
+	"toast": {
+		"error": "ไม่สามารถดึงข้อมูลแพ็กเกจได้ในขณะนี้"
+	},
+	"filter": {
+		"search_placeholder_admin": "ค้นหา Job ID, ชื่องาน",
+		"search_placeholder_supervisor": "ค้นหางาน",
+		"status": "สถานะ",
+		"filter": "ตัวกรอง",
+		"job_type": "ประเภทงาน",
+		"all": "ทั้งหมด",
+		"filter_title": "ตัวกรอง",
+		"department": "แผนก",
+		"apply": "ใช้ตัวกรอง",
+		"clear": "ล้างตัวกรอง"
+	},
+	"status": {
+		"open": "เปิดรับ",
+		"pre_schedule": "รอกำหนดการ",
+		"pending": "รออนุมัติ",
+		"closed": "ปิดรับ",
+		"rejected": "ถูกปฏิเสธ"
+	},
+	"table": {
+		"empty_admin": "ยังไม่มีประกาศงาน",
+		"empty_supervisor": "ยังไม่มีงานที่คุณสร้าง",
+		"empty_no_match": "ไม่พบงานที่ตรงกับเงื่อนไข",
+		"error_message": "เกิดข้อผิดพลาดในการโหลดข้อมูล กรุณาลองใหม่",
+		"refresh": "ลองใหม่",
+		"job_id": "รหัสงาน",
+		"department": "แผนก",
+		"job_title": "ชื่องาน",
+		"status": "สถานะ",
+		"job_type": "ประเภทงาน",
+		"hired_target": "จ้างแล้ว / เป้าหมาย",
+		"created_at": "สร้างเมื่อ",
+		"actions": "การดำเนินการ",
+		"applicants": "ผู้สมัคร"
+	},
+	"model": {
+		"create_job": "สร้างงาน",
+		"select_job_type": "เลือกประเภทงาน",
+		"part_time": "พาร์ทไทม์",
+		"full_time": "เต็มเวลา",
+		"choose_package_use": "เลือกแพ็กเกจที่จะใช้",
+		"no_package": "ไม่มีแพ็กเกจ",
+		"cancel": "ยกเลิก",
+		"next": "ถัดไป",
+		"card": {
+			"position_hiring": "ตำแหน่งที่เปิดรับ",
+			"job_posts": "ประกาศงาน"
+		},
+		"validation": {
+			"select_job_type": "กรุณาเลือกประเภทงานก่อนดำเนินการต่อ",
+			"select_package": "กรุณาเลือกแพ็กเกจก่อนดำเนินการต่อ"
+		}
+	}
+}
